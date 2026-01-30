@@ -1,43 +1,94 @@
-# 🚀 Luke Fisher Projects
+# 👋 Hey, I'm Luke Fisher
 
-Welcome! This is a showcase of some of the projects I've worked on, including bots, websites, and contributions to Minecraft communities.  
+I build APIs, bots, and automation tools — mostly focused on Discord, Minecraft integrations, and community tooling.
 
-## 📊 GitHub Stats
+---
 
-![GitHub Profile Views](https://komarev.com/ghpvc/?username=itz-me-fisherYT&style=flat-square)  
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=itz-me-fisherYT&show_icons=true&theme=radical)  
+## 🚀 Featured Projects
+
+### 🤖 Discord Profile API
+API project focused on retrieving and serving Discord user profile data for bots, dashboards, and tools.
+
+🔗 Repo:  
+https://github.com/itz-me-fisherYT/discord-profile-api
+
+---
+
+### 🎮 Roblox API
+API utilities and tooling for interacting with Roblox-related data and services.
+
+🔗 Repo:  
+https://github.com/itz-me-fisherYT/Roblox-Api
+
+---
+
+### 🌐 Portfolio Website
+My personal website built using GitHub Pages.  
+Used to showcase projects, links, and contact info.
+
+🔗 Repo:  
+https://github.com/itz-me-fisherYT/itz-me-fisherYT.github.io
+
+🌍 Live Site:  
+https://www.itzfisher.org/
+
+---
+
+### ⛏ MineCord
+Minecraft ↔ Discord bridge style tooling and bot development focused on syncing communities between game servers and Discord.
+
+🔗 Repo:  
+https://github.com/itz-me-fisherYT/MineCord
+
+---
+
+## 🧠 What I Build
+
+- Discord Bots  
+- REST APIs  
+- Minecraft ↔ Discord Bridges  
+- Community Automation Tools  
+- Web Dashboards & Sites  
+
+---
 
 ## 🛠 Tech Stack
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+**Languages**
+- JavaScript
+- Python
+- HTML / CSS
 
-## 🛠 Projects
+**Backend / Tools**
+- Node.js  
+- Discord.js  
+- Express  
+- Git / GitHub  
 
-- **🎮 Minecraft-Discord Bots**  
-  Bots that relay messages between Minecraft servers and Discord, built with Node.js and Discord.js.
+---
 
-- **🤖 Discord Bots (Python & JS)**  
-  Custom commands, embeds, and help systems for Discord servers.  
+## 🌍 Links
 
-- **🌐 Portfolio Website**  
-  Personal website showcasing projects and contact info.  
-  [View Website](https://www.itzfisher.org/) | [Website Code](https://github.com/itz-me-fisherYT)  
+🌐 Website  
+https://www.itzfisher.org/
 
-- **📺 CjsGoose Discord Bot**  
-  My bot for the server and channel: CjsGoose.  
-   [Discord Bot Code For CjsGoose](https://github.com/itz-me-fisherYT/Goose-Discord-Bot/) |[YouTube](https://www.youtube.com/@cjsgoose) | [Discord](https://discord.gg/4dj4fvKKRv)  
+💻 GitHub  
+https://github.com/itz-me-fisherYT  
 
-## 💼 Staff Work at EverCore SMP
+💬 Discord  
+https://discord.com/users/1319567972335091773  
 
-- Contributions as staff member in the Minecraft server At PureBliss.minehut.gg | Join today!.  
-  [PureBliss Discord](https://discord.gg/Q9MPyQ4z24)  
+🔗 Profile  
+https://guns.lol/itzrealfisher  
 
-## 📫 Contact
+---
 
-- Discord: [Luke Fisher](https://discord.com/users/1319567972335091773)
-- Guns.lol: [Guns.Lol](https://guns.lol/itzrealfisher)
-- GitHub: [itz-me-fisherYT](https://github.com/itz-me-fisherYT) 
+## 📌 Current Focus
+
+- Building better APIs  
+- Improving bot performance + stability  
+- Expanding Minecraft ↔ Discord integrations  
+
+---
+
+⭐ Feel free to check out my repos or reach out.
