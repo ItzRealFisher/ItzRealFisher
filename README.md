@@ -1,94 +1,30 @@
-# 👋 Hey, I'm Luke Fisher
+# Hey, I'm Fisher
 
-I build APIs, bots, and automation tools — mostly focused on Discord, Minecraft integrations, and community tooling.
+I build Minecraft tools, Discord projects, websites, and random ideas that seem useful enough to become real.
 
----
+## Main Projects
 
-## 🚀 Featured Projects
+| Project | What it is |
+| --- | --- |
+| [BlockBase Launcher](https://github.com/itz-me-fisherYT/BlockBase-Launcher) | A custom Minecraft Java launcher with profiles, Microsoft login, modpack imports, Modrinth/CurseForge browsing, running instance controls, and GitHub release updates. |
+| [BlockBase Website](https://github.com/BlockBaseApp/BlockBaseApp.github.io) | The public GitHub Pages site for BlockBaseMC. |
+| [MineCord](https://github.com/itz-me-fisherYT/MineCord) | Minecraft and Discord related project work. |
+| [itz-me-fisherYT.github.io](https://github.com/itz-me-fisherYT/itz-me-fisherYT.github.io) | My personal website source for [itzfisher.org](https://www.itzfisher.org/). |
+| [Sentra](https://github.com/itz-me-fisherYT/Sentra) | Another one of my main public projects. |
 
-### 🤖 Discord Profile API
-API project focused on retrieving and serving Discord user profile data for bots, dashboards, and tools.
+## What I'm Working On
 
-🔗 Repo:  
-https://github.com/itz-me-fisherYT/discord-profile-api
+- BlockBaseMC Launcher releases and updater flow
+- Minecraft launcher features, instance management, and modpack support
+- Discord and web projects
+- Keeping the rest of my experiments private until they are ready
 
----
+## Links
 
-### 🎮 Roblox API
-API utilities and tooling for interacting with Roblox-related data and services.
-
-🔗 Repo:  
-https://github.com/itz-me-fisherYT/Roblox-Api
-
----
-
-### 🌐 Portfolio Website
-My personal website built using GitHub Pages.  
-Used to showcase projects, links, and contact info.
-
-🔗 Repo:  
-https://github.com/itz-me-fisherYT/itz-me-fisherYT.github.io
-
-🌍 Live Site:  
-https://www.itzfisher.org/
+- Portfolio: [itzfisher.org](https://www.itzfisher.org/)
+- BlockBaseMC: [blockbaseapp.github.io](https://blockbaseapp.github.io/)
+- Guns.lol: [guns.lol/itzrealfisher](https://guns.lol/itzrealfisher)
 
 ---
 
-### ⛏ MineCord
-Minecraft ↔ Discord bridge style tooling and bot development focused on syncing communities between game servers and Discord.
-
-🔗 Repo:  
-https://github.com/itz-me-fisherYT/MineCord
-
----
-
-## 🧠 What I Build
-
-- Discord Bots  
-- REST APIs  
-- Minecraft ↔ Discord Bridges  
-- Community Automation Tools  
-- Web Dashboards & Sites  
-
----
-
-## 🛠 Tech Stack
-
-**Languages**
-- JavaScript
-- Python
-- HTML / CSS
-
-**Backend / Tools**
-- Node.js  
-- Discord.js  
-- Express  
-- Git / GitHub  
-
----
-
-## 🌍 Links
-
-🌐 Website  
-https://www.itzfisher.org/
-
-💻 GitHub  
-https://github.com/itz-me-fisherYT  
-
-💬 Discord  
-https://discord.com/users/1319567972335091773  
-
-🔗 Profile  
-https://guns.lol/itzrealfisher  
-
----
-
-## 📌 Current Focus
-
-- Building better APIs  
-- Improving bot performance + stability  
-- Expanding Minecraft ↔ Discord integrations  
-
----
-
-⭐ Feel free to check out my repos or reach out.
+Not affiliated with Mojang, Microsoft, Prism Launcher, CurseForge, or Modrinth.
