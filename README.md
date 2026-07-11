@@ -1,30 +1,29 @@
 # Hey, I'm Fisher
 
-I build Minecraft tools, Discord projects, websites, and random ideas that seem useful enough to become real.
+I build Minecraft tools, websites, and random ideas that seem useful enough to become real.
 
-## Main Projects
+My public GitHub is pretty small right now because most experiments stay private until they are ready.
+
+## Public Projects
 
 | Project | What it is |
 | --- | --- |
-| [BlockBase Launcher](https://github.com/itz-me-fisherYT/BlockBase-Launcher) | A custom Minecraft Java launcher with profiles, Microsoft login, modpack imports, Modrinth/CurseForge browsing, running instance controls, and GitHub release updates. |
-| [BlockBase Website](https://github.com/BlockBaseApp/BlockBaseApp.github.io) | The public GitHub Pages site for BlockBaseMC. |
-| [MineCord](https://github.com/itz-me-fisherYT/MineCord) | Minecraft and Discord related project work. |
-| [itz-me-fisherYT.github.io](https://github.com/itz-me-fisherYT/itz-me-fisherYT.github.io) | My personal website source for [itzfisher.org](https://www.itzfisher.org/). |
-| [Sentra](https://github.com/itz-me-fisherYT/Sentra) | Another one of my main public projects. |
+| [pay-everyone](https://github.com/itz-me-fisherYT/pay-everyone) | A client-side Fabric mod for sending configurable economy payment commands to multiple players. |
+| [itz-me-fisherYT.github.io](https://github.com/itz-me-fisherYT/itz-me-fisherYT.github.io) | My personal portfolio website source for [itzfisher.org](https://www.itzfisher.org/). |
+| [itz-me-fisherYT](https://github.com/itz-me-fisherYT/itz-me-fisherYT) | The profile README and GitHub profile config repo. |
 
 ## What I'm Working On
 
-- BlockBaseMC Launcher releases and updater flow
-- Minecraft launcher features, instance management, and modpack support
-- Discord and web projects
-- Keeping the rest of my experiments private until they are ready
+- Minecraft mods, tools, and server quality-of-life ideas
+- My portfolio site and public project pages
+- Keeping unfinished experiments private until they are actually worth showing
 
 ## Links
 
 - Portfolio: [itzfisher.org](https://www.itzfisher.org/)
-- BlockBaseMC: [blockbaseapp.github.io](https://blockbaseapp.github.io/)
+- GitHub: [github.com/itz-me-fisherYT](https://github.com/itz-me-fisherYT)
 - Guns.lol: [guns.lol/itzrealfisher](https://guns.lol/itzrealfisher)
 
 ---
 
-Not affiliated with Mojang, Microsoft, Prism Launcher, CurseForge, or Modrinth.
+if it works DONT TOUCH IT!!
