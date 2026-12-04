@@ -1,29 +1,21 @@
-# Hey, I'm Fisher
+# 𝑭𝒊𝒔𝒉𝒆𝒓
 
-I build Minecraft tools, websites, and random ideas that seem useful enough to become real.
+Just a guy online.
 
-My public GitHub is pretty small right now because most experiments stay private until they are ready.
-
-## Public Projects
-
-| Project | What it is |
-| --- | --- |
-| [pay-everyone](https://github.com/ItzRealFisher/pay-everyone) | A client-side Fabric mod for sending configurable economy payment commands to multiple players. |
-| [itz-me-fisherYT.github.io](https://github.com/itz-me-fisherYT/ItzRealFisher.github.io) | My personal portfolio website source for [itzfisher.org](https://www.itzfisher.org/). |
-| [itz-me-fisherYT](https://github.com/ItzRealFisher/ItzRealFisher) | The profile README and GitHub profile config repo. |
-
-## What I'm Working On
-
-- Minecraft mods, tools, and server quality-of-life ideas
-- My portfolio site and public project pages
-- Keeping unfinished experiments private until they are actually worth showing
-
-## Links
-
-- Portfolio: [itzfisher.org](https://www.itzfisher.org/)
-- GitHub: [github.com/itz-me-fisherYT](https://github.com/ItzRealFisher)
-- Guns.lol: [guns.lol/itzrealfisher](https://guns.lol/itzrealfisher)
+[Website](https://www.itzfisher.org/) · [GitHub](https://github.com/ItzRealFisher)
 
 ---
 
-if it works DONT TOUCH IT!!
+## 🌿 The Weed Network
+
+- 🎬 [Weedflix](https://weedflix.to/) — Movies, TV, anime & manga.
+- 🎵 [Weedtunes](https://weedtunes.cc/) — Ad-free music.
+- 🔒 [WeedVPN](https://weedvpn.surf/) — Free VPN.
+
+[Explore the Network](https://www.itzfisher.org/network/)
+
+*Stream freely. Browse privately.*
+
+---
+
+If it works, DON'T TOUCH IT!!
